@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distill Reading Notes"
+  short_description: "Turn each excerpt into practical life upgrades"
+  default_prompt: "Use $distill-reading-notes to summarize each excerpt in this book note, show newest first, number oldest to newest, and update the companion Notes file."
